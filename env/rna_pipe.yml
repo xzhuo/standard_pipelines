@@ -1,8 +1,9 @@
 name: rna_pipe
 channels:
-  - bioconda
   - conda-forge
   - defaults
+  - bioconda
+  - r
 dependencies:
   - _libgcc_mutex=0.1=main
   - _openmp_mutex=5.1=1_gnu
@@ -10,6 +11,7 @@ dependencies:
   - _r-mutex=1.0.0=anacondar_1
   - _sysroot_linux-64_curr_repodata_hack=3=haa98f57_10
   - alabaster=0.7.16=py312h06a4308_0
+  - alsa-lib=1.2.8=h166bdaf_0
   - anndata=0.12.2=pyhd8ed1ab_1
   - annotated-types=0.6.0=py312h06a4308_0
   - anyio=4.10.0=py312h06a4308_0
@@ -28,9 +30,9 @@ dependencies:
   - bzip2=1.0.8=h5eee18b_6
   - c-ares=1.34.5=hef5626c_0
   - c-blosc2=2.17.1=h4257ac4_0
-  - ca-certificates=2025.9.9=h06a4308_0
+  - ca-certificates=2026.10.20=h06a4308_0
   - cairo=1.16.0=hb05425b_5
-  - certifi=2025.8.3=py312h06a4308_0
+  - certifi=2026.10.19=py312h06a4308_0
   - cffi=1.17.1=py312h1fdaa30_1
   - charset-normalizer=3.3.2=pyhd3eb1b0_0
   - click=8.2.1=py312h06a4308_0
@@ -53,6 +55,7 @@ dependencies:
   - docutils=0.21.2=py312h06a4308_0
   - donfig=0.8.1.post1=py312h06a4308_0
   - expat=2.7.1=h6a678d5_0
+  - fastqc=0.13.0=hdfd78af_0
   - filelock=3.17.0=py312h06a4308_0
   - font-ttf-dejavu-sans-mono=2.37=hd3eb1b0_0
   - font-ttf-inconsolata=2.001=hcb22688_0
@@ -68,6 +71,7 @@ dependencies:
   - gettext=0.25.1=h3f43e3d_1
   - gettext-tools=0.25.1=h3f43e3d_1
   - gfortran_impl_linux-64=11.2.0=h7a446d4_16
+  - giflib=5.2.2=h5eee18b_0
   - glib=2.78.1=hfc55251_0
   - glib-tools=2.78.1=hfc55251_0
   - graphite2=1.3.14=h295c915_1
@@ -79,6 +83,7 @@ dependencies:
   - hatch=1.14.1=pyhd8ed1ab_0
   - hatchling=1.27.0=py312h06a4308_0
   - hdf5=1.14.5=h2b7332f_2
+  - htslib=1.22.1=h566b1c6_0
   - httpcore=1.0.9=py312h06a4308_0
   - httpx=0.28.1=py312h06a4308_0
   - humanfriendly=10.0=py312h06a4308_2
@@ -112,6 +117,8 @@ dependencies:
   - libasprintf-devel=0.25.1=h3f43e3d_1
   - libavif=1.1.1=h5eee18b_0
   - libblas=3.9.0=1_h86c2bf4_netlib
+  - libcblas=3.9.0=6_ha36c22a_netlib
+  - libcups=2.3.3=h36d4200_3
   - libcurl=8.15.0=hc1efc7f_0
   - libdeflate=1.22=h5eee18b_0
   - libedit=3.1.20230828=h5eee18b_0
@@ -168,24 +175,29 @@ dependencies:
   - natsort=8.4.0=py312h06a4308_0
   - ncurses=6.5=h7934f7d_0
   - networkx=3.5=py312h06a4308_0
+  - nomkl=1.0=h5ca1d4c_0
   - nspr=4.35=h6a678d5_0
   - nss=3.89.1=h6a678d5_0
-  - numba=0.62.1=py312h907b442_0
-  - numcodecs=0.14.1=py312h2c38b39_0
-  - numexpr=2.11.0=py312hccd6f0b_1
-  - numpy=2.3.3=py312hc213724_0
-  - numpy-base=2.3.3=py312hf387b04_0
-  - numpydoc=1.9.0=py312h06a4308_0
+  - numba=0.62.1=py312h6d1259f_1
+  - numcodecs=0.17.1=py312h0ec8046_0
+  - numexpr=2.14.2=py312h0000c9d_101
+  - numpy=2.3.5=py312h33ff503_1
+  - numpydoc=1.11.0=pyh5ded981_1
+  - openblas=0.3.1=hd130d23_0
+  - openjdk=17.0.3=h58dac75_5
   - openjpeg=2.5.2=he7f1fd0_0
-  - openssl=3.5.4=h26f9b46_0
+  - openssl=3.5.9=h1b28b03_0
   - packaging=25.0=py312h06a4308_0
   - pandas=2.3.2=py312h277b779_0
   - pango=1.50.14=hd33c08f_0
+  - parallel=20260922=hd8ed1ab_0
   - pathspec=0.12.1=py312h06a4308_0
   - patsy=1.0.1=py312h06a4308_0
   - pbzip2=1.1.13=h1fcc475_2
   - pcre2=10.40=hc3806b6_0
+  - perl=5.44.0=0_h47b2149_perl5
   - pexpect=4.9.0=py312h06a4308_0
+  - picard=3.5.0=hdfd78af_0
   - pigz=2.8=h54e0aa7_0
   - pillow=11.1.0=py312hcea889d_0
   - pip=25.2=pyhc872135_0
@@ -230,6 +242,7 @@ dependencies:
   - roman-numerals-py=3.1.0=py312h06a4308_0
   - rpds-py=0.22.3=py312h4aa5aa6_0
   - rseqc=5.0.4=pyhdfd78af_1
+  - samtools=1.22.1=h96c455f_0
   - scanpy=1.7.2=pyhdfd78af_0
   - scikit-learn=1.7.2=py312h505adc9_0
   - scipy=1.16.2=py312ha592af2_0
@@ -253,8 +266,10 @@ dependencies:
   - sphinxcontrib-qthelp=2.0.0=pyhd3eb1b0_1
   - sphinxcontrib-serializinghtml=2.0.0=pyhd3eb1b0_0
   - sqlite=3.50.2=hb25bd0a_1
+  - star=2.7.11b=h5ca1c30_8
   - statsmodels=0.14.5=py312h76ea63d_0
   - stdlib-list=0.10.0=py312h06a4308_0
+  - stringtie=3.0.3=h29c0135_0
   - sysroot_linux-64=2.17=h57e8cba_10
   - tbb=2021.8.0=hdb19cb5_0
   - threadpoolctl=3.5.0=py312he106c6f_0
@@ -284,8 +299,11 @@ dependencies:
   - xorg-libxau=1.0.12=h9b100fa_0
   - xorg-libxdmcp=1.1.5=h9b100fa_0
   - xorg-libxext=1.3.6=h9b100fa_0
+  - xorg-libxfixes=6.0.1=h9b100fa_0
+  - xorg-libxi=1.8.2=h9b100fa_0
   - xorg-libxrender=0.9.12=h9b100fa_0
   - xorg-libxt=1.3.1=h9b100fa_0
+  - xorg-libxtst=1.2.5=h9b100fa_3
   - xorg-xorgproto=2024.1=h5eee18b_1
   - xz=5.8.1=hbcc6ac9_2
   - xz-gpl-tools=5.8.1=hbcc6ac9_2
@@ -297,3 +315,4 @@ dependencies:
   - zlib-ng=2.0.7=h5eee18b_0
   - zstandard=0.24.0=py312h3d778a8_0
   - zstd=1.5.7=h11fc155_0
+prefix: /scratch/devtools/xzhuo/miniconda3/envs/rna_pipe
