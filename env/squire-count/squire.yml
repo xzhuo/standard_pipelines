@@ -1,0 +1,31 @@
+# SQuIRE Count 0.9.9.92 | legacy Linux x86-64 | flexible channel priority
+# Run the accompanying run_squire_count.py --check after environment creation.
+name: squire
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - "python==2.7.15"
+  - "pip==20.1.1"
+  - "setuptools==44.0.0"
+  - "wheel==0.37.1"
+  - "samtools==1.1"
+  - "bedtools==2.25.0"
+  - "stringtie==1.3.3"
+  - "pyfaidx==0.5.9.5"
+  - "six==1.16.0"
+  - "urllib3==1.26.15"
+  - "idna==2.10"
+  - "pyopenssl==19.1.0"
+  - "cryptography==2.8"
+  - "ipaddress==1.0.23"
+  - "certifi==2019.11.28"
+  - "openssl==1.1.1w"
+  - "zlib==1.2.11"
+  - "libzlib==1.2.11"
+  - "sqlite==3.38.5"
+  - "tk==8.6.12"
+  - pip:
+      - "https://files.pythonhosted.org/packages/90/cd/273b6978ace72ef1d3f35610206e44e4527d557500e3d7b39732f2b4dd3c/urllib3_secure_extra-0.1.0-py2.py3-none-any.whl#sha256=f7adcb108b4d12a4b26b99eb60e265d087f435052a76aefa396b6ee85e9a6ef9"
+      - "https://github.com/wyang17/SQuIRE/archive/885bf4d39cdb98c13036a9019bad12c52f4fd790.zip#sha256=e63d17e8780bc6f5b8f186a1860d755d028cbe8b5b90c8c7d57a7fca90842d79"
